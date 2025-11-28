@@ -4,7 +4,7 @@ To evaluate model performance, we use a combination of **classification**, **ope
 
 ---
 
-# **1. Core Classification Metrics**
+## **1. Core Classification Metrics**
 
 ### **Accuracy**
 
@@ -41,7 +41,7 @@ Weighted-F1 accounts for class imbalance and gives an overall performance measur
 
 ---
 
-# **2. Operational & Real-Time Metrics**
+## **2. Operational & Real-Time Metrics**
 
 ### **False Positive Rate (FPR)**
 
@@ -73,7 +73,7 @@ Important for mobile deployment; aims:
 
 ---
 
-# **3. Robustness Metrics**
+## **3. Robustness Metrics**
 
 ### **Noise Robustness Score**
 
@@ -96,7 +96,7 @@ Measures how well the model performs across:
 
 ---
 
-# **4. Fairness & Bias Metrics**
+## **4. Fairness & Bias Metrics**
 
 To ensure equitable performance across diverse users:
 
@@ -105,7 +105,7 @@ To ensure equitable performance across diverse users:
 
 ---
 
-# **5. End-to-End Safety Metrics**
+## **5. End-to-End Safety Metrics**
 
 ### **False Alerts per User per Month**
 
