@@ -1,4 +1,4 @@
-# ✅ **1. MVP Architecture — Full Explanation**
+# **1. MVP Architecture — Full Explanation**
 
 ## **MVP Goal**
 A fast, practical version of DV audio detection using **an existing off-the-shelf emotion model** (no heavy training), a simple **mapping layer**, and a **rule-based decision engine**.
@@ -80,7 +80,7 @@ Since MVP does **not** train a new model, the datasets are those used by the **u
 
 ---
 
-# ✅ **2. Final Target Architecture — Full Explanation**
+# **2. Final Target Architecture — Full Explanation**
 
 ## **Final Goal**
 A production-grade, highly robust, **multimodal DV detection system** combining:
@@ -234,7 +234,7 @@ These help the model generalize beyond acted emotion.
 
 ---
 
-# 🚀 **Side-by-Side Summary**
+# **Side-by-Side Summary**
 
 | Aspect | MVP Architecture | Final Target Architecture |
 |--------|------------------|---------------------------|
